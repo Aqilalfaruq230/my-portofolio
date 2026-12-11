@@ -1,0 +1,25 @@
+{
+  "name": "my-portofolio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+"scripts": {
+  "build": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aqilalfaruq230/my-portofolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Aqilalfaruq230/my-portofolio/issues"
+  },
+  "homepage": "https://github.com/Aqilalfaruq230/my-portofolio#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "tailwindcss": "^4.3.3"
+  }
+}
